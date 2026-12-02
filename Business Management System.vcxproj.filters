@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\Employee">
+      <UniqueIdentifier>{a3ed45ab-cdb8-45a9-bb41-28d1f153d22d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Employee\Entity">
+      <UniqueIdentifier>{a1a3eea8-453e-4d2f-b3c6-0790e37ad324}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Employee\Repository">
+      <UniqueIdentifier>{7b648ae7-ca35-448e-9f5e-679501c4b12c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Employee\UI">
+      <UniqueIdentifier>{71fd5b6e-51b7-4f3d-b574-aa779cfff841}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Employee\UI\Screens">
+      <UniqueIdentifier>{1c4616b6-4d1c-4daf-9424-1c2e24bef70b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Employee\UI\Display">
+      <UniqueIdentifier>{624e745e-4ad7-4308-bb0b-f0866fb5c9a8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EmployeeRepository.cpp">
+      <Filter>Header Files\Employee\Repository</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="InputValidate.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EmployeeEntity.h">
+      <Filter>Header Files\Employee\Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="EmployeeRepository.h">
+      <Filter>Header Files\Employee\Repository</Filter>
+    </ClInclude>
+    <ClInclude Include="DisplayUtils.h">
+      <Filter>Header Files\Employee\UI\Display</Filter>
+    </ClInclude>
+    <ClInclude Include="EmployeeStoragetxt.h">
+      <Filter>Header Files\Employee\Repository</Filter>
+    </ClInclude>
+    <ClInclude Include="AddScreen.h">
+      <Filter>Header Files\Employee\UI\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="DeleteScreen.h">
+      <Filter>Header Files\Employee\UI\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="SearchScreen.h">
+      <Filter>Header Files\Employee\UI\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="ShowScreen.h">
+      <Filter>Header Files\Employee\UI\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="UpdateSalaryScreen.h">
+      <Filter>Header Files\Employee\UI\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="UpdateScreen.h">
+      <Filter>Header Files\Employee\UI\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="EmployeeMenuScreen.h">
+      <Filter>Header Files\Employee\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="EmployeeValidation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
